@@ -1,0 +1,33 @@
+# Build outputs (CMake + Ninja)
+build/
+dist/
+out/
+
+# Binary artifacts
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.obj
+*.o
+*.so
+
+# Endstone runtime / plugin data
+plugins/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Editor and OS noise
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local backups
+*.bak*
+*.pre-*
+*.orig
