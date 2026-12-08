@@ -928,17 +928,6 @@ Status ShopService::sell(const PlayerRef &player, std::string_view item_id, int 
     return Status::success();
 }
 
-void ShopService::compensate_sell(const PlayerRef &player, const ShopItemConfig &item, int items)
-{
-    Outcome<int> returned =
-        world_.give_item(player.uuid, item.item_type, items, item.data, item.display_name, item.lore);
-    if (!returned || returned.value > 0) {
-        log_.error("shop: could not give sold items back after a failed transaction");
-        return;
-    }
-    log_.warning("shop: sell transaction failed; items were returned to the player");
-}
-
 void ShopService::compensate_sell_reverse(const PlayerRef &player, const ShopItemConfig &item, int units,
                                           Money total, const std::string &ref)
 {

@@ -80,7 +80,7 @@ private:
     [[nodiscard]] bool compensate_buy(const PlayerRef &player, const std::string &item_id, Money unit_price,
                                       int item_amount, int leftover_items, const std::string &ref, bool finite,
                                       int max_stock);
-    void compensate_sell(const PlayerRef &player, const ShopItemConfig &item, int items);
+
     /// Undo a committed sale when the items could not be removed afterwards.
     void compensate_sell_reverse(const PlayerRef &player, const ShopItemConfig &item, int units, Money total,
                                  const std::string &ref);

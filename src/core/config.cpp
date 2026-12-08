@@ -404,6 +404,11 @@ bool load_economy(const TomlValue &root, ConfigLoadResult &result, EconomyConfig
         result.status = invalid("economy.baltop_page_size must be positive");
         return false;
     }
+    if (economy.allow_negative) {
+        result.warnings.push_back(
+            "economy.allow_negative is true, but the schema declares players.balance CHECK (balance >= 0); "
+            "writing a negative balance will fail with a constraint error.");
+    }
     reader.unknown_keys();
     return true;
 }

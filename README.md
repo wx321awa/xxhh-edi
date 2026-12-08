@@ -56,7 +56,7 @@ xxhh-edi/
 │   └── modules/          teleport / home / suicide / economy / shop / menu
 ├── tests/                独立 CMake + fakes 单元测试（core/teleport/economy/menu）
 ├── tools/                check-contract.ps1、review-report.ps1
-├── docs/                 architecture.md、toolchain.md、review.md、verification.md
+├── docs/                 architecture.md、toolchain.md、review.md
 └── third_party/          sqlite3 amalgamation
 ```
 
